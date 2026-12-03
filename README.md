@@ -1,140 +1,38 @@
-<h1 align="center">Hi 👋, I'm Abdou Aziz Daback Ba</h1>
-<h3 align="center">Aspiring Software Developer | Computer Science Student at Epitech Rennes</h3>
+## Abdou Aziz Daback Ba
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=aking221&label=Profile%20views&color=0e75b6&style=flat" alt="aking221" />
-</p>
+**Software Engineer · Backend & Infrastructure**
+Apprentice at **OVHcloud** · MSc student at **Epitech Rennes** · Rennes, France
 
-<p align="center">
-  <a href="https://linkedin.com/in/abdou-aziz-ba-104041190" target="_blank">
-    <img src="https://img.shields.io/badge/-LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:abdou-aziz-daback.ba@epitech.eu">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Me" />
-  </a>
-</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/abdou-aziz-dabackba)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:abdou-aziz-daback.ba@epitech.eu)
+[![Portfolio](https://img.shields.io/badge/Portfolio-222222?style=flat-square&logo=githubpages&logoColor=white)](https://aking221.github.io/)
 
 ---
 
-### 🏆 GitHub Trophies
+### Projects
 
-<p align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=aking221&theme=onedark&no-frame=true&margin-w=15" alt="GitHub Trophies" />
-  </a>
-</p>
+**ImpactCV** · AI career assistant
+Reads a candidate's CV, finds matching job offers, writes tailored applications and trains the candidate with a real-time voice interview. Includes a CV editor with a live preview, explained match scores, and a local fallback model fine-tuned for when cloud LLMs are unavailable.
+<sub>FastAPI · PostgreSQL · Celery · Next.js · TypeScript · WebRTC · Ollama · Docker</sub>
 
----
+**Gateway** · privacy-first LLM gateway
+A local proxy between my tools and LLM providers. It detects sensitive data in the whole context before anything leaves the machine, classifies each request with a local model, applies a policy and routes to the right model. It logs metadata only, never content.
+<sub>Python · Ollama · OpenAI & Anthropic APIs</sub>
 
-### 🧑‍💻 About Me
+**Carnet** · notes from LLM conversations
+Turns explanations from LLM conversations into short, linked Markdown notes, one concept per note, with spaced-repetition review. Relevant notes can be added to a new prompt instead of resending the whole history.
+<sub>Python · Markdown · spaced repetition</sub>
 
-- 🔭 I’m currently working on **various school projects and personal coding challenges**
-- 🌱 I’m expanding my knowledge in **Python, PHP, and Java**
-- 👯 I’m open to collaborating on **open-source projects** and **tech communities**
-- ⚡ Fun fact: **I'm an avid gamer and enjoy applying problem-solving skills to both games and code!**
+**QEC decoder** · 🥉 3rd out of 92 teams
+Quantum error-correction hackathon (Kaggle, Niels Bohr Institute, Nov. 2026): a fast, deterministic decoder for a qLDPC quantum code under circuit-level noise.
+<sub>Python · NumPy · Numba · Stim</sub>
 
----
-
-### 🚀 Featured Projects
-
-- **Job Board Project**: A web application for job postings and applications, built with Node.js, React, and MySQL (not yet available online).
-- **Portfolio Website**: A personal website that showcases my skills, built using HTML, CSS, and JavaScript. *[Visit here](https://aking221.github.io/)*
-
+**Hospitalisation prediction** · 🏆 winner, DataLab Hackathon (Élysée, Nov. 2025)
+Full preprocessing pipeline and a hybrid XGBoost + Random Forest model, with the best predictions among 100+ teams.
+<sub>Python · pandas · scikit-learn · XGBoost</sub>
 
 ---
 
-### 📚 Currently Learning
+### Tech
 
-- Exploring **Machine Learning with Python** to broaden my understanding of data science concepts.
-- Gaining proficiency in **React** to develop interactive, responsive front-end applications.
-
----
-
-### 🌟 Motto
-
-> "The only way to do great work is to love what you do." - Steve Jobs
-
----
-
-### 🚀 Skills & Technologies
-
-#### Programming Languages
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=java&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
-  <img src="https://img.shields.io/badge/-NestJs-ea2845?style=flat-square&logo=nestjs&logoColor=white" alt="NestJs"
-</p>
-
-#### Frontend Development
-<p>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS" />
-  <img src="https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap" />
-  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React" />
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" />
-</p>
-
-#### Backend Development
-<p>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node-dot-js&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express.js" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
-  <img src="https://img.shields.io/badge/postgresql-4169e1?style=for-the-badge&logo=postgresql&logoColor=white" alt="postgresql"/>
-  <img src="https://img.shields.io/badge/docker-257bd6?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
-</p>
-
-#### Other Tools & Platforms
-<p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
-  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" />
-  <img src="https://img.shields.io/badge/Materialize-EE6E73?style=for-the-badge&logo=material-design&logoColor=white" alt="Materialize" />
-  
-</p>
-
----
-
-### 📊 My GitHub Stats
-
-<table align="center">
-  <tr>
-    <td align="center">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aking221&layout=compact&theme=dark" alt="Most Used Languages" />
-    </td>
-    <td align="center">
-      <img src="https://github-readme-streak-stats.herokuapp.com/?user=aking221&theme=dark" alt="Commit Streak" />
-    </td>
-  </tr>
-</table>
-
----
-
-### 📈 GitHub Contributions Overview
-
-<p align="center">
-  <a href="https://github.com/ashutosh00710/github-readme-activity-graph">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=Aking221&theme=react-dark&bg_color=1a1a1a&color=57c7d4&line=9a9a9a&point=403d3d&area=true&hide_border=true" alt="GitHub Activity Graph" />
-  </a>
-</p>
-
-
----
-
-### 📬 Get in Touch
-
-- **LinkedIn**: [Abdou Aziz Daback Ba](https://linkedin.com/in/abdou-aziz-ba-104041190)
-- **Email**: [abdou-aziz-daback.ba@epitech.eu](mailto:abdou-aziz-daback.ba@epitech.eu)
-
----
-
-### 🎉 Fun Fact
-When I’m not coding, I’m leveling up in gaming, and often find myself applying similar strategies in problem-solving!
-
----
-
-Thank you for visiting my profile! Let’s connect and create something awesome together 🚀
-
----
+<img src="https://skillicons.dev/icons?i=python,fastapi,nestjs,ts,react,nextjs,flutter,postgres,mongodb,redis,docker,kubernetes,githubactions,linux" alt="Tech stack" />
