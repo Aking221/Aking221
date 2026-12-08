@@ -1,77 +1,59 @@
-## Hi, I'm Abdou Aziz 👋
+## Abdou Aziz Daback Ba
 
-**Software Engineer · Backend & Infrastructure**
-Apprentice at **OVHcloud** · MSc student at **Epitech Rennes** · Rennes, France
+**Software Engineer · AI** · Rennes, France
+Apprentice software engineer at OVHcloud · MSc at Epitech Rennes (2024 – 2027)
 
-I design backend systems that map the real world precisely, run reliably, and are documented well enough to hand over.
-Open to a **full-time role from September 2027**.
+> If I can't replay it, I don't trust it.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-aking221.github.io-34d399?style=flat-square&logo=githubpages&logoColor=white)](https://aking221.github.io/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/abdou-aziz-dabackba)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:abdou-aziz-daback.ba@epitech.eu)
+Open to a **full-time software engineering role in AI from September 2027**.
 
----
-
-### 🏢 Right now
-
-At **OVHcloud** (Exchange team), I'm designing the team's **CMDB**: the source of truth linking servers, IPs, networks and services, fed from the OVHcloud API and vSphere.
-Python services on **PostgreSQL**, workflows orchestrated with **Temporal**, deployed on **Kubernetes** through CI/CD on **CDS**, with the architecture documented in ADRs for the SRE team.
+[Portfolio](https://aking221.github.io/) · [CV](https://aking221.github.io/cv.html) · [LinkedIn](https://linkedin.com/in/abdou-aziz-dabackba) · [abdou-aziz-daback.ba@epitech.eu](mailto:abdou-aziz-daback.ba@epitech.eu)
 
 ---
 
-### 🚀 Projects
+### Results you can check
 
-**ImpactCV** · AI career assistant *(team project)*
-Reads a candidate's CV, finds matching job offers, writes tailored applications and trains the candidate with a real-time voice interview.
-- CV studio: import PDF or Word, edit directly on a live preview, rendered with Typst
-- Real-time voice interview over WebRTC, resumable, with a debrief
-- Multi-provider LLMs with fallbacks, plus a fine-tuned local model
-- Privacy by design: data export, account deletion, automatic purge (GDPR)
-
-<sub>FastAPI · PostgreSQL · Celery · Redis · Next.js · TypeScript · WebRTC · Ollama · Docker</sub>
-
-**Gateway** · privacy-first LLM gateway *(personal)*
-A local proxy between my tools and LLM providers. It detects sensitive data in the whole context before anything leaves the machine, classifies each request with a local model, applies a policy and routes to the right model. It logs metadata only, never content.
-<sub>Python · Ollama · OpenAI & Anthropic APIs</sub>
-
-**Carnet** · notes from LLM conversations *(personal)*
-Turns explanations from LLM conversations into short, linked Markdown notes, one concept per note, with spaced-repetition review. Relevant notes can be added to a new prompt instead of resending the whole history.
-<sub>Python · Markdown · spaced repetition</sub>
-
-**QEC decoder** · 🥉 3rd out of 92 teams
-Quantum error-correction hackathon (Kaggle, Niels Bohr Institute, Nov. 2026): a fast, deterministic decoder for a qLDPC quantum code under circuit-level noise.
-<sub>Python · NumPy · Numba · Stim</sub>
-
-**Hospitalisation prediction** · 🏆 winner, DataLab Hackathon (Élysée, Nov. 2025)
-A complete preprocessing pipeline and a hybrid XGBoost + Random Forest model, with the best predictions among 100+ teams.
-<sub>Python · pandas · scikit-learn · XGBoost</sub>
-
----
-
-### 💼 Experience
-
-| When | Role | What |
+| | What | How to check it |
 | --- | --- | --- |
-| 2026 – 2027 | **Software Engineer · OVHcloud** (apprenticeship) | CMDB for the Exchange team: Python, PostgreSQL, Temporal, Kubernetes, CDS |
-| 2025 | **Full-stack Developer · Etayage** (apprenticeship) | Nest.js and Flutter apps, API integration, Bash automation, Docker |
-| 2024 | **Full-stack Developer · CSE** (internship) | Web app to manage topography equipment |
-| 2023 | **Intern · KTY Consulting** | Billing database maintenance, data automation |
+| 🥉 | **3rd of 92**, quantum decoding hackathon (Kaggle · Niels Bohr Institute, Nov. 2026), team FRode. Our decoder gives the same output, byte for byte, on 5, 16 or 48 threads. | [Replay it in your browser](https://aking221.github.io/replay.html) · [team repository](https://github.com/GeranLeDev/QEC_Decoder_Hakathon_2026) |
+| 🏆 | **3rd prize, in a team**, national hackathon of the Élysée DataLab and Epitech (Dec. 2025, 850 students, 15 campuses): public data and the flu vaccination strategy. | [Announcement on elysee.fr](https://www.elysee.fr/emmanuel-macron/2025/12/02/hackathon-national-donnees-publiques-au-service-de-linteret-general) |
+| 🏎️ | **Crash & Learn** (Epitech, 2026): reinforcement learning for autonomous racing, from 48 of 120 races finished in heavy rain to 540 of 540 on the final test, each decision rule committed before its races. | [Case study](https://aking221.github.io/case.html) |
 
-### 🎓 Education
-
-- **MSc in Computer Science, Epitech Rennes** (2024 – 2027, work-study)
-- **DST in Computer Science, École Supérieure Polytechnique** (2022 – 2024)
+Every claim of my portfolio, with the way to check it: [aking221.github.io/proof.html](https://aking221.github.io/proof.html).
 
 ---
 
-### 🧰 Tech
+### Projects
 
-<img src="https://skillicons.dev/icons?i=python,fastapi,nestjs,ts,react,nextjs,flutter,postgres,mongodb,redis,docker,kubernetes,githubactions,linux" alt="Tech stack" />
+- **[Portfolio](https://github.com/Aking221/Aking221.github.io)**: Dakar and Rennes rebuilt in 3D from OpenStreetMap and sewn together, plus a match tool that checks a job offer against [one data file](https://aking221.github.io/api/me.json). No framework, no tracker.
+- **Gateway** *(personal)*: local LLM proxy that finds sensitive data before anything leaves the machine, classifies requests with a local model and routes them by policy.
+- **Carnet** *(personal)*: LLM conversations turned into linked Markdown notes with spaced repetition, reused as prompt context.
+- **ImpactCV** *(team project, Epitech)*: about 475 automated tests, run by the CI on every push.
+- **[Job Board](https://github.com/Aking221/Job_Board_Project)** *(Epitech, 2024)*: React front end, Node.js / Express API, MySQL.
 
-- **Backend:** Python (FastAPI, Quart, Poetry), Nest.js, Express.js, REST / OpenAPI, Java, PHP
-- **Infrastructure:** Docker, Kubernetes, Temporal, Celery, GitHub Actions, CDS, Linux, vSphere
-- **Data:** PostgreSQL, MySQL, MongoDB, Redis, data modelling
-- **AI & ML:** LLM agents, Ollama, LoRA fine-tuning, scikit-learn, XGBoost, NumPy, Numba
-- **How I work:** Agile, code reviews, ADRs, tests before merge · 🇫🇷 native · 🇬🇧 fluent
+---
 
-<sub>Most of my work lives in private company and school repositories, so public stats only show part of it.</sub>
+### Path
+
+| When | Where |
+| --- | --- |
+| 2026 – 2027 | Software Engineer, apprenticeship · OVHcloud |
+| 2025 | Full-stack Developer · Etayage |
+| 2024 | Intern · CSE, Dakar |
+| 2023 | Intern · KTY Consulting, Dakar |
+| 2024 – 2027 | MSc, work-study · Epitech Rennes |
+| 2022 – 2024 | DST in Computer Science · École Supérieure Polytechnique, Dakar |
+
+The whole trip, with the two decisions that shaped it: [aking221.github.io/journey.html](https://aking221.github.io/journey.html).
+
+---
+
+### Tech
+
+- **Every day:** Python, PostgreSQL, Docker, Kubernetes, FastAPI, Git, Linux, REST APIs, data modelling
+- **Solid:** TypeScript, React, Next.js, Nest.js, Node.js, Flutter, Redis, Celery, GitHub Actions, CI/CD, LLM engineering
+- **Explored:** PyTorch, ONNX, scikit-learn, XGBoost, pandas, NumPy, Numba, Ollama, LoRA
+
+French (native) · English (fluent)
+
+<sub>Most of my work lives in private company and school repositories, so this page only shows part of it.</sub>
